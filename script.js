@@ -417,6 +417,17 @@ function getResponse(input) {
         <a href="https://github.com/DarsiniLakshmiah/EDA_Global_Terrorism_in_R" target="_blank">🔗 View on GitHub</a>`;
     }
 
+    // FINRA
+    if (/finra|ferrari nitro|trade surveillance/i.test(q)) {
+        return `<strong>FINRA &mdash; Data Engineer (Contract)</strong><br>
+        Tysons, VA, USA &middot; Nov 2026 &ndash; Present<br><br>
+        &bull; Building real-time trade surveillance pipelines with AWS Kinesis Data Streams, Managed Service for Apache Flink, Lambda, and S3<br>
+        &bull; Contributing to Ferrari Nitro, an agentic AI project for automated surveillance pattern creation and validation<br>
+        &bull; Developing Python, Spark/PySpark, Hive, and HQL ETL pipelines on AWS EMR<br>
+        &bull; EMR migrations improved speed by 10&ndash;40%; Graviton adoption cut costs by 10%<br>
+        &bull; Building data quality checks and automated reports with Presto, PostgreSQL, Python, JavaScript, and Highcharts; delivering builds through Jenkins CI/CD`;
+    }
+
     // Skills
     if (/skill|tech|stack|tool|language|program|python|sql|pyspark|sas|tableau|power bi|aws|docker|pandas|numpy|scikit|ml|machine learn|langgraph|langchain|crewai|autogen|databricks|snowflake|airflow|dbt|mongodb/i.test(q)) {
         return `💻 <strong>Darsini's Tech Stack:</strong><br><br>
@@ -430,8 +441,10 @@ function getResponse(input) {
     }
 
     // Experience
-    if (/experience|work|job|company|career|profession|intern|employ|aarp|amazon|natwest|gwu|george washington/i.test(q)) {
+    if (/experience|work|job|company|career|profession|intern|employ|finra|aarp|amazon|natwest|gwu|george washington/i.test(q)) {
         return `💼 <strong>Work Experience</strong><br><br>
+        <strong>FINRA</strong> &mdash; Data Engineer (Contract) (Nov 2026 &ndash; Present)<br>
+        &nbsp;&nbsp;Real-time AWS trade surveillance, agentic AI automation, Spark/PySpark ETL on EMR, data quality and reporting; 10&ndash;40% faster processing and 10% lower costs<br><br>
         🟣 <strong>AARP</strong> — Data Scientist, Generative AI (Sep 2025–Mar 2026)<br>
         &nbsp;&nbsp;RAG marketing intelligence assistant, Dockerized REST API, MLflow eval framework (+15% retrieval recall), LightGBM propensity model across 20M+ interactions<br><br>
         🟠 <strong>Amazon</strong> — Data Scientist, Data & Analytics (May–Aug 2025)<br>
